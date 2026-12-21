@@ -94,8 +94,8 @@ A simple, modern, beginner-friendly educational web application built as an **Ar
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/ayushmis191/Ai-smartlearn.git
+cd Ai-smartlearn
 ```
 
 ### 2. Install Dependencies
