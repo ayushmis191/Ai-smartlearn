@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/*
+ * AI SmartLearn Theme Configuration
+ * White & Light-Blue educational palette using Plus Jakarta Sans (headings),
+ * DM Sans (body text), and JetBrains Mono (code & tabular numbers).
+ */
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0f172a;
+    background-color: #f8fafc;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Keep numbers cleanly aligned across dashboards, quizzes, and progress tables */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AI SmartLearn",
+  "description": "AI SmartLearn – An AI-Powered Personalized Learning Platform and Chatbot Tutor aligned with UN SDG 4 – Quality Education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
